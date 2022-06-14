@@ -6,7 +6,7 @@ https://www.audiokinetic.com/en/ <p>
 The Audio Middleware tool we will utilise to spatialise sounds in the level. 
 The HVCC does not support Wwise versions after 2019.2.11. However, we had issues with this version so used the same version as AudioKinetic in the 1 minute Wwise series. (https://www.audiokinetic.com/learn/videos/ftucjYF5QX8/?course=wwise301&lesson=2&ref=Ambient_Soundscape)
 
-### Unity Editor Version 2020.3.18f1 
+### Unity Editor version 2020.3.18f1 
 https://unity.com <p>
 This was to standardise versions between working locations, more modern versions of Unity should also open the project, however may encounter bugs. 
 
