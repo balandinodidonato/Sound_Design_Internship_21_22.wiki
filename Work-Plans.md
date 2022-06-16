@@ -1,6 +1,6 @@
 ## David Work Plan 
 
-15 Hours Per week across 12 weeks
+180 hours to be completed by the submission date August 15, 2022.
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
