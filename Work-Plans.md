@@ -15,7 +15,7 @@ Week Number | Date | Hours (Aimed) | Task | General Comment
 4 | 20th June – 26thJune | 17 | Design Stone Box Break & HP Box Break | Creating a PD Patch
 5 | 27th June – 03 July | 17 | Design Crystal Pickup & Footsteps Stone | Creating a PD Patch
 6 | 04th July – 10th July | 17 | Implement Sounds | Implementing created sounds
-7 | 11th July – 17th July | 17 | Design Birds & Foliage | Creating a PD Patch
+7 | 11th July – 17th July | 17 | Design Birds or Insects & Foliage | Creating a PD Patch
 8 | 18th July – 24th July | 17 | Design Spaceship Landing& Wet dirt footsteps | Creating a PD Patch
 9 | 25th July – 31 July | 17 | Implement Sounds | Implementing created sounds
 10 | 1st August – 7thAugust | 17 | Bug Testing | Resolving any issues that pop up
