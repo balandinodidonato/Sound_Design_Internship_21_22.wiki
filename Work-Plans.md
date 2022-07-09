@@ -29,7 +29,7 @@ Week Number | Date | Hours (Aimed) | Task | General Comment
 
 Week No | Day | Hours | Task | General Comments
 -- | -- | -- | -- | --
-1 | 30th of May – 5th of June | 15 | GitHub Set-up | Setting up branches, milestones, and issues in GitHub.
+1 | 30th of May – 5th of June | 15 | GitHub Set-up, Heavy Compiler Set-up | Setting up branches, milestones, and issues in GitHub; Installing required components for the use of Heavy Compiler (Hvcc by Enzie Audio).
 2 | 6th   of May – 12th of June | 15 | Footsteps (Grass), Weapon Pickup  | Creating Pd patches; Creating Hvcc Plugins out of Pd Patches; Adding Hvcc Plugins into Wwise; Creating Wwise Events; Generating Soundbanks; Editing C# Scripts in Unity Project; Creating a C# Script to Trigger a Weapon PickUp Sound; Testing The Sounds Inside a Unity Project.
 3 | 13th of May – 19th of June | 17 | Boss - Grenadier Footsteps, Gateway Portal | Creating Pd patches; Creating Hvcc Plugins out of Pd Patches; Adding Hvcc Plugins into Wwise; Creating Wwise Events; Creating Volume, Low-pass, and Panning Attenuations; Generating Soundbanks; Editing C# Scripts in Unity Project; Testing The Sounds Inside a Unity Project.
 4 | 20th of May – 26th of June | 17 | Enemy - Chomper Footsteps, Boss - Grenadier Punch | Creating Pd patches; Creating Hvcc Plugins out of Pd Patches; Adding Hvcc Plugins into Wwise; Creating Wwise Events; Creating Volume, Low-pass, and Panning Attenuations; Generating Soundbanks; Editing C# Scripts in Unity Project; Testing The Sounds Inside a Unity Project.
