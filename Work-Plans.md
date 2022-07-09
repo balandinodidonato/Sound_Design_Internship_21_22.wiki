@@ -30,14 +30,14 @@ Week Number | Date | Hours (Aimed) | Task | General Comment
 Week No | Day | Hours | Task | General Comments
 -- | -- | -- | -- | --
 1 | 30th of May – 5th of June | 15 | GitHub Set-up | Setting up branches, milestones, and issues in GitHub.
-2 | 6th   of May – 12th of June | 15 | Footsteps (Grass) | Creating a Pd patch
-3 | 13th of May – 19th of June | 15 | Weapon Pickup | Creating a Pd patch
-4 | 20th of May – 26th of June | 15 | Enemy 1 (Growl, Attack, Death) | Creating a Pd patch
-5 | 27th of May – 03rd of July | 15 | Pressure Switch | Creating a Pd patch
-6 | 4th   of July – 10th of July | 15 | Door Open, Portal /Helping with Pd patches implementation into Unity. | Creating a Pd patch/ implementing and testing Pd within Unity
-7 | 11th of July – 17th of July | 15 | Boss Footsteps (Grass), Enemy Footsteps (Grass) | Creating Pd patches
-8 | 18th of July – 24th of July | 15 | Boss Footsteps (Stone), Spaceship Hum | Creating Pd patches
-9 | 25th of July – 31st of July | 15 | Boss Growl, Flies, | Creating Pd patches
-10 | 1st    of August – 7th of July | 15 | Boss Attack / Helping with Pd patches implementation into Unity. | Creating a Pd patch/ implementing and testing Pd within Unity
-11 | 8th    of August – 14th of August | 15 | Boss Death, Player Death, | Creating Pd patches
-12 | 15th  of August – 21st of August | 15 | Bug Fixing/ Video Demonstration | Fixing the last bugs and Creating and demonstrating the video.
+2 | 6th   of May – 12th of June | 15 | Footsteps (Grass), Weapon Pickup  | Creating Pd patches; Creating Hvcc Plugins out of Pd Patches; Adding Hvcc Plugins into Wwise; Creating Wwise Events; Generating Soundbanks; Editing C# Scripts in Unity Project; Creating a C# Script to Trigger a Weapon PickUp Sound; Testing The Sounds Inside a Unity Project.
+3 | 13th of May – 19th of June | 17 | Boss - Grenadier Footsteps, Gateway Portal | Creating Pd patches; Creating Hvcc Plugins out of Pd Patches; Adding Hvcc Plugins into Wwise; Creating Wwise Events; Creating Volume, Low-pass, and Panning Attenuations; Generating Soundbanks; Editing C# Scripts in Unity Project; Testing The Sounds Inside a Unity Project.
+4 | 20th of May – 26th of June | 17 | Enemy - Chomper Footsteps, Boss - Grenadier Punch | Creating Pd patches; Creating Hvcc Plugins out of Pd Patches; Adding Hvcc Plugins into Wwise; Creating Wwise Events; Creating Volume, Low-pass, and Panning Attenuations; Generating Soundbanks; Editing C# Scripts in Unity Project; Testing The Sounds Inside a Unity Project.
+5 | 27th of May – 03rd of July | 17 | Boss - Grenadier "Grenade Bounce", Boss - Grenadier "Grenade Explosion"  | Creating Pd patches; Creating Hvcc Plugins out of Pd Patches; Adding Hvcc Plugins into Wwise; Creating Wwise Events; Creating Volume, Low-pass, and Panning Attenuations; Generating Soundbanks; Editing C# Scripts in Unity Project; Testing The Sounds Inside a Unity Project.
+6 | 4th   of July – 10th of July | 17 | Boss - Grenadier "Grenade Shot", Boss - Grenadier "Shield Up" | Creating Pd patches; Creating Hvcc Plugins out of Pd Patches; Adding Hvcc Plugins into Wwise; Creating Wwise Events; Creating Volume, Low-pass, and Panning Attenuations; Generating Soundbanks; Editing C# Scripts in Unity Project; Testing The Sounds Inside a Unity Project.
+7 | 11th of July – 17th of July | 17 | Boss Footsteps (Grass), Enemy Footsteps (Grass) | Creating Pd patches
+8 | 18th of July – 24th of July | 17 | Boss Footsteps (Stone), Spaceship Hum | Creating Pd patches
+9 | 25th of July – 31st of July | 17 | Boss Growl, Flies, | Creating Pd patches
+10 | 1st    of August – 7th of July | 17 | Boss Attack / Helping with Pd patches implementation into Unity. | Creating a Pd patch/ implementing and testing Pd within Unity
+11 | 8th    of August – 14th of August | 14 | Boss Death, Player Death, | Creating Pd patches
+12 | 15th  of August | 15 | Submission | Submission | Submission
