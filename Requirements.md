@@ -1,5 +1,5 @@
 ## Utilised Programs
-> These are the required versions of software to run this repository.
+These are the required versions of software to run this repository.
 
 ### Wwise version 2019.2.1.7250 
 > https://www.audiokinetic.com/en/ <p>
