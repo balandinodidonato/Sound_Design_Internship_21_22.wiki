@@ -1,17 +1,17 @@
 ## Utilised Programs
-These are the required versions of software to run this repository.
+> These are the required versions of software to run this repository.
 
 ### Wwise version 2019.2.1.7250 
-https://www.audiokinetic.com/en/ <p>
+> https://www.audiokinetic.com/en/ <p>
 The Audio Middleware tool we will utilise to spatialise sounds in the level. 
 The HVCC does not support Wwise versions after 2019.2.11. However, we had issues with this version so used the same version as AudioKinetic in the 1 minute Wwise series. (https://www.audiokinetic.com/learn/videos/ftucjYF5QX8/?course=wwise301&lesson=2&ref=Ambient_Soundscape)
 
 ### Unity Editor version 2020.3.18f1 
-https://unity.com <p>
+> https://unity.com <p>
 This was to standardise versions between working locations, more modern versions of Unity should also open the project, however may encounter bugs. 
 
 ### Pure Data version 0.52-1 
-http://puredata.info <p>
+> http://puredata.info <p>
 An open source Visual Scripting language often used for sound. Sounds are created in PD before being converted in the HVCC.
 
 ### HVCC by Enzien Audio 
@@ -20,15 +20,15 @@ This is a program that allows the conversion of Pure Data Patches to Wwise plugi
 This requires Python 2. It must also be retargeted to the chosen Wwise SDK, refer to the HVCC docs for more information.
 
 ### Unity 3D Game Kit 
-https://github.com/Unity-Technologies/Gamekit3D <p>
+> https://github.com/Unity-Technologies/Gamekit3D <p>
 A free asset on the Asset store however to allow for easier git integration we are working from the available GitHub repository for the project. 
 
 ### GitHub Desktop 
-https://desktop.github.com <p>
+> https://desktop.github.com <p>
 This allows easy editing of the repository.
 
 ### Git & Git LFS 
-https://git-scm.com <p>
+> https://git-scm.com <p>
 Some lighting assets are larger than the 100MB GitHub limit therefore Git LFS must be installed to clone or push to repository. 
 
 ## Plugin Locations
