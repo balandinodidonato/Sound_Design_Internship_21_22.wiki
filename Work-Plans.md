@@ -11,8 +11,8 @@ Week Number | Date | Hours (Aimed) | Task | General Comment
 -- | -- | -- | -- | --
 1 | 30 May – 5th June | 15 | Learn Git Hub & Gather Resources | I am new to Git so collaborating in this way requires understanding the software
 2 | 6th June – 12 June | 15 | Design Wind Sound & Water Sound | Creating a PD Patch
-3 | 13th June – 19thJune | 17 | Design Character Jump & Weapon Swing | Creating a PD Patch
-4 | 20th June – 26thJune | 17 | Design Stone Box Break & HP Box Break | Creating a PD Patch
+3 | 13th June – 19th June | 17 | Design Character Jump & Weapon Swing | Creating a PD Patch
+4 | 20th June – 26th June | 17 | Design Stone Box Break & HP Box Break | Creating a PD Patch
 5 | 27th June – 03 July | 17 | Design Crystal Pickup & Footsteps Stone | Creating a PD Patch
 6 | 04th July – 10th July | 17 | Implement Sounds | Implementing created sounds
 7 | 11th July – 17th July | 17 | Design Birds or Insects & Foliage | Creating a PD Patch
