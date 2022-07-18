@@ -18,8 +18,8 @@ Week Number | Date | Hours (Aimed) | Task | General Comment
 7 | 11th July – 17th July | 17 | Design Birds or Insects & Foliage | Creating a PD Patch
 8 | 18th July – 24th July | 17 | Design Spaceship Landing& Wet dirt footsteps | Creating a PD Patch
 9 | 25th July – 31 July | 17 | Implement Sounds | Implementing created sounds
-10 | 1st August – 7thAugust | 17 | Bug Testing | Resolving any issues that pop up
-11 | 8th August – 14thAugust | 14 | Create Video demonstration | Great for Portfolio
+10 | 1st August – 7thAugust | 17 | Create Video demonstration | Great for Portfolio
+11 | 8th August – 14thAugust | 14 | Report Work | For Assignment Submission
 12 | 15 August | Submission | Submission | Submission
 
 </html>
