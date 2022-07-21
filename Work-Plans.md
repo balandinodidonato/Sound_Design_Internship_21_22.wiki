@@ -17,7 +17,7 @@ Week Number | Date | Hours (Aimed) | Task | General Comment
 6 | 04th July – 10th July | 17 | Implement Sounds | Implementing created sounds
 7 | 11th July – 17th July | 17 | Design Birds or Insects & Foliage | Creating a PD Patch
 8 | 18th July – 24th July | 17 | Design Spaceship Landing& Wet dirt footsteps | Creating a PD Patch
-9 | 25th July – 31 July | 17 | Implement Sounds | Implementing created sounds
+9 | 25th July – 31 July | 17 | Optimisation | optimising implemented sounds
 10 | 1st August – 7th August | 17 | Create Video demonstration | Great for Portfolio
 11 | 8th August – 14th August | 14 | Report Work | For Assignment Submission
 12 | 15 August | Submission | Submission | Submission
