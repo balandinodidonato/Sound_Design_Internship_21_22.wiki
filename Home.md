@@ -1,4 +1,4 @@
-Welcome to the Sound-Design-Internship-21-22 wiki!
+Welcome to the Sound-Design-Internship_21_22 wiki!
 
 This Wiki contains information about the  Sound Design Internship 2021 / 2022.
 
