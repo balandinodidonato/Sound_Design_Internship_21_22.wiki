@@ -30,3 +30,7 @@ This allows easy editing of the repository.
 ### Git & Git LFS 
 > https://git-scm.com <p>
 Some lighting assets are larger than the 100MB GitHub limit therefore Git LFS must be installed to clone or push to repository. 
+
+### Visual Studio 
+> https://visualstudio.microsoft.com/vs/ <p>
+A free to individuals Code Editor. Required to compile plugins. 
