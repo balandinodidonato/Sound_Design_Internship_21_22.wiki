@@ -1,5 +1,5 @@
 
-This video breaks down the project undertaken by Interns David and Modestas while on the Sound Design Internship 22_22. It discusses the process for Implementation as well as demonstrating the end result in context. 
+This video breaks down the project undertaken by Interns David and Modestas while on the Sound Design Internship 21_22. It discusses the process for Implementation as well as demonstrating the end result in context. 
 It focuses on the 3 key areas approached on the project SFX, Ambience and Music. Each is explored through one example that best demonstrates the process and functions of that area of sound design. 
 
 ## The Ambience <p>
