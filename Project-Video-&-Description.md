@@ -9,3 +9,7 @@ The Example describes the process of mimicking the wind using subtractive synthe
 The music for this level is procedurally generated just like the other areas however, the computer has less say in when it really triggers the chords. The chords are predefined by the creator not chosen at random by the computer. <p>
 
 ## The Boss <p>
+
+
+## Modestas Demo Video <p>
+In this video, I demonstrate the work undertaken during the course of this internship (Pure Data Patches, Wwise, Unity, Scripts). At the end of the video, there is a gameplay demo that shows all the sounds in action.
