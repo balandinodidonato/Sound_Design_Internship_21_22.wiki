@@ -1,1 +1,0 @@
-In this video, I demonstrate the work undertaken during the course of this internship. 
